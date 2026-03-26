@@ -1,0 +1,15 @@
+# 数据处理与自然语言处理基础库
+nltk
+datasets
+
+# 模型训练
+gensim
+
+# 降维与机器学习工具
+scikit-learn
+
+# 数据可视化
+matplotlib
+
+# Jupyter 环境 (用于运行 .ipynb 文件)
+jupyter
